@@ -1,17 +1,13 @@
 def get_student_details():
-    x = "nandan"   # name
-    y = 85         # marks
-    z = 21         # age
+    name = "nandan"
+    marks = 85
+    age = 21
 
     return {
-        "name": x,
-        "marks": y,
-        "age": z
+        "name": name,
+        "marks": marks,
+        "age": age
     }
 
-def main():
-    details = get_student_details()
-    print(details)
-
 if __name__ == "__main__":
-    main()
+    print(get_student_details())
