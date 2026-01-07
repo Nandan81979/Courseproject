@@ -1,4 +1,4 @@
-from app.main import get_student_details
+from student import get_student_details
 
 def test_student_details():
     result = get_student_details()
